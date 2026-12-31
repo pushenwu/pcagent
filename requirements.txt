@@ -1,0 +1,7 @@
+mss>=9
+pillow>=10
+numpy>=1.26
+opencv-python>=4.10
+pywin32>=306
+requests>=2.31
+rapidocr-onnxruntime>=1.4
